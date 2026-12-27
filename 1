@@ -1,0 +1,49 @@
+## find the sum of 3 digit number entered by use
+number = int(input('enter the number :'))
+
+a= number%10
+number = number//10
+b = number%10
+number = number//10
+c= number%10
+print(a+b+c)
+
+##
+number = int(input("Enter the number: "))
+
+i =  1
+while i<11:
+    print(number, '*', i, '=', number *i)
+    i += 1
+
+## downward population count how much was the population in last 10 years and increase by 10% every year
+
+curr_pop = 10000
+
+for i in range(10,0,-1):
+    print(i, curr_pop)
+    curr_pop = curr_pop/1.1
+
+###
+# Guessing game
+
+# generate a random integer between 1 and 100
+import random
+jackpot = random.randint(1,100)
+
+guess = int(input('guess karo'))
+counter = 1
+while guess != jackpot:
+  if guess < jackpot:
+    print('galat!guess higher')
+  else:
+    print('galat!guess lower')
+
+  guess = int(input('guess karo'))
+  counter += 1
+
+else:
+  print('correct guess')
+  print('attempts',counter)
+
+    
